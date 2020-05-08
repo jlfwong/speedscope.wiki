@@ -2,7 +2,7 @@
 
 py-spy has an explicit output format for speedscope (See https://github.com/benfred/py-spy/issues/115).
 
-To record a profile on an already-running process with rbspy, run:
+To record a profile on an already-running process with py-spy, run:
 
 ```
 sudo py-spy record --pid $PID --format speedscope -o profile.speedscope.json
