@@ -12,7 +12,7 @@ To export the resulting profile, click the "Export" button in the top right.
 
 ![Click to export](https://imgur.com/k6fhhXT.png)
 
-This should export a file like "www.my-website.com-recording.json"
+This should export a file like `www.my-website.com-recording.json`
 
 You should be able to open that file in https://www.speedscope.app/.
 
