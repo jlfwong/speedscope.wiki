@@ -1,4 +1,4 @@
-speedscope supports three profiler-agnostic formats which are designed for use by tools which generate custom profiles: speedscope's own file format, Brendan Gregg's [collapsed stack format](https://github.com/BrendanGregg/flamegraph#2-fold-stacks), and Google's ["Trace Event Format"](https://docs.google.com/document/d/1CvAClvFfyA5R-PhYUmn5OOQtYMH4h6I0nSsKchNAySU/preview)
+speedscope supports three profiler-agnostic formats which are designed for use by tools which generate custom profiles: speedscope's own file format, Brendan Gregg's [collapsed stack format](https://github.com/BrendanGregg/flamegraph#2-fold-stacks), and Google's [Trace Event Format](https://docs.google.com/document/d/1CvAClvFfyA5R-PhYUmn5OOQtYMH4h6I0nSsKchNAySU/preview)
 
 ## speedscope's file format
 
