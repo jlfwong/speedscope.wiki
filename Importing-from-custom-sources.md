@@ -8,7 +8,7 @@ The file format is documented here: [file-format-spec.ts](https://github.com/jlf
 
 An example profile can be found here: [simple.speedscope.json](https://github.com/jlfwong/speedscope/blob/100578c536a3afab39fb6803d28913d12eac29c5/sample/profiles/speedscope/0.0.1/simple.speedscope.json).
 
-If you author tools which generate this format, and speedscope should be able to import the result. This was e.g. the strategy used to add an output format for speedscope to `rbspy`. See [rbspy/rbspy#161](https://github.com/rbspy/rbspy/pull/161).
+If you author tools which generate this format, speedscope should be able to import the result. This was e.g. the strategy used to add an output format for speedscope to `rbspy`. See [rbspy/rbspy#161](https://github.com/rbspy/rbspy/pull/161).
 
 ## Brendan Gregg's collapsed stack format
 If you want a simpler file format to generate and don't care about the units used for each stack, then Brendan Gregg's collapsed stack format is easy to generate and understand.
