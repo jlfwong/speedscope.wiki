@@ -76,4 +76,4 @@ npx react-native-release-profiler --fromDownload --appId <your appId>
 npx react-native-release-profiler --local <path to profile>
 ```
 
-To view, drag and drop the profile saved in your current working directory into Spedscope. It should be transformed with sourcemaps!
+To view, drag and drop the profile saved in your current working directory into Speedscope. It should be transformed with sourcemaps!
